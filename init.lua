@@ -223,7 +223,7 @@ minetest.register_node("protect_block_area:protect", override({
 		"default_stone.png^protector_overlay.png^protector_logo.png"
 	},
 	sounds = default.node_sound_stone_defaults(),
-	groups = { dig_immediate = 2, unbreakable = 1 },
+	groups = { dig_immediate = 2, unbreakable = 1, digtron_on_place = 1 },
 	is_ground_content = false,
 	paramtype = "light",
 	light_source = 4,
